@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "likeclient",
+  "version": "${version}",
+  "name": "LIKE Client",
+  "description": "Modern PvP utility client for Minecraft Fabric",
+  "authors": ["likekyle01"],
+  "contact": {
+    "homepage": "https://github.com/likekyle01",
+    "sources": "https://github.com/likekyle01/LIKE-Client-V1"
+  },
+  "license": "MIT",
+  "icon": "assets/likeclient/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.likekyle.client.LIKEClientMod"]
+  },
+  "mixins": ["likeclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
